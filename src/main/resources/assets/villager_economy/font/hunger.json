@@ -1,0 +1,31 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "minecraft:gui/sprites/hud/food_full.png",
+      "height": 9,
+      "ascent": 8,
+      "chars": [
+        "\uE000"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:gui/sprites/hud/food_half.png",
+      "height": 9,
+      "ascent": 8,
+      "chars": [
+        "\uE001"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:gui/sprites/hud/food_empty.png",
+      "height": 9,
+      "ascent": 8,
+      "chars": [
+        "\uE002"
+      ]
+    }
+  ]
+}

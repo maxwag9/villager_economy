@@ -1,0 +1,42 @@
+{
+	"schemaVersion": 1,
+	"id": "villager_economy",
+	"version": "${version}",
+	"name": "Villager Economy",
+	"description": "Villagers are BORING!!! They don't do their jobs and don't have fun! With this mod, I can assure you that the villagers will be fixed. They will trade with each other, have inventories, be able to pick up anything, can actually shear sheep and breed and kill pigs and more. They will even throw eggs!",
+	"authors": [
+		"maxwag9"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC BY-NC-SA",
+	"icon": "assets/villager_economy/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.villagereconomy.VillagerEconomy"
+		],
+		"client": [
+			"dev.villagereconomy.client.VillagerEconomyClient"
+		],
+        "jade": [
+          "dev.villagereconomy.integration.jade.VillagerEconomyJadePlugin"
+        ]
+	},
+    "mixins": [
+      "villager_economy.mixins.json",
+      {
+        "config": "villager_economy.client.mixins.json",
+        "environment": "client"
+      }
+    ],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+    "accessWidener": "villager_economy.accesswidener"
+}

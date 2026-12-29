@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.villagereconomy.client.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "VillagerRendererMixin",
+    "VillagerRenderStateMixin",
+    "CrossedArmsItemLayerMixin",
+    "VillagerModelMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

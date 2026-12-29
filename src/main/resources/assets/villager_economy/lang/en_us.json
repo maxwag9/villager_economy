@@ -1,0 +1,15 @@
+{
+  "config.jade.plugin_villager_economy.livestock_owner": "Livestock owner",
+  "config.jade.plugin_villager_economy.livestock_herd": "Managed livestock",
+
+  "villager_economy.jade.livestock.sheep": "Sheep: %d / %d",
+  "villager_economy.jade.livestock.pigs": "Pigs: %d / %d",
+  "villager_economy.jade.livestock.chickens": "Chickens: %d / %d",
+  "villager_economy.jade.livestock.cows": "Cows: %d / %d",
+
+  "villager_economy.jade.livestock.herd_color": "Herd: ",
+  "villager_economy.jade.livestock.unassigned": "Herd: Unassigned",
+  "villager_economy.jade.hunger": "Hunger: ",
+  "entity.villager_economy.villager.storekeeper": "Storekeeper",
+  "container.villager_economy.village_storage": "Village Storage"
+}
